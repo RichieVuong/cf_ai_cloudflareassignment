@@ -1,0 +1,19 @@
+name = "ai-research-agent"
+main = "src/index.ts"
+compatibility_date = "2024-04-03"
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "RESEARCH_AGENT"
+class_name = "ResearchAgent"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["ResearchAgent"]
+
+[[workflows]]
+name = "RESEARCH_WORKFLOW"
+binding = "RESEARCH_WORKFLOW"
+class_name = "ResearchWorkflow"

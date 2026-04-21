@@ -1,0 +1,21 @@
+{
+  "name": "cloudflare-ai-research-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260421.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.84.1"
+  },
+  "dependencies": {
+    "agents": "^0.11.4",
+    "agents-sdk": "^1.0.0"
+  }
+}
